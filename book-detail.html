@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitob Tafsilotlari - Bayon</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>BAYON</h1>
+                <p>Kitob Do'koni</p>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Bosh Sahifa</a></li>
+                <li><a href="catalog.html">Katalog</a></li>
+                <li><a href="about.html">Biz Haqimizda</a></li>
+                <li><a href="contact.html">Aloqa</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="wishlist.html" class="wishlist-btn">
+                    <span class="icon">♡</span>
+                    <span class="badge" id="wishlist-count">0</span>
+                </a>
+                <a href="cart.html" class="cart-btn">
+                    <span class="icon">🛒</span>
+                    <span class="badge" id="cart-count">0</span>
+                </a>
+                <a href="account.html" class="account-btn">
+                    <span class="icon">👤</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Book Detail Section -->
+    <section class="book-detail-section">
+        <div class="book-detail-container" id="book-detail">
+            <!-- Book details will be loaded here -->
+        </div>
+    </section>
+
+    <!-- Related Books -->
+    <section class="related-section">
+        <h2>Shunga O'xshash Kitoblar</h2>
+        <div class="books-grid" id="related-books">
+            <!-- Related books will be loaded here -->
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section">
+        <h2>Sharhlar</h2>
+        <div class="reviews-container">
+            <div class="add-review">
+                <h3>Sharh Qo'shish</h3>
+                <form onsubmit="addReview(event)">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <select required>
+                        <option value="">Reyting Tanlang</option>
+                        <option value="5">5 Yulduz</option>
+                        <option value="4">4 Yulduz</option>
+                        <option value="3">3 Yulduz</option>
+                        <option value="2">2 Yulduz</option>
+                        <option value="1">1 Yulduz</option>
+                    </select>
+                    <textarea placeholder="Sharh yozing..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Sharh Qo'shish</button>
+                </form>
+            </div>
+            <div class="reviews-list" id="reviews-list">
+                <!-- Reviews will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Bayon Kitob Do'koni</h4>
+                <p>Eng yaxshi kitoblarni topish uchun sizning ishonchli hamkoringiz</p>
+            </div>
+            <div class="footer-section">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="catalog.html">Katalog</a></li>
+                    <li><a href="about.html">Biz Haqimizda</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Qonuniy</h4>
+                <ul>
+                    <li><a href="#">Shartlar</a></li>
+                    <li><a href="#">Maxfiylik Siyosati</a></li>
+                    <li><a href="#">Qaytarish Siyosati</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Ijtimoiy Tarmoqlar</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Bayon Kitob Do'koni. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

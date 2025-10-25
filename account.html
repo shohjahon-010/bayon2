@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akkaunt - Bayon Kitob Do'koni</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>BAYON</h1>
+                <p>Kitob Do'koni</p>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Bosh Sahifa</a></li>
+                <li><a href="catalog.html">Katalog</a></li>
+                <li><a href="about.html">Biz Haqimizda</a></li>
+                <li><a href="contact.html">Aloqa</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="wishlist.html" class="wishlist-btn">
+                    <span class="icon">♡</span>
+                    <span class="badge" id="wishlist-count">0</span>
+                </a>
+                <a href="cart.html" class="cart-btn">
+                    <span class="icon">🛒</span>
+                    <span class="badge" id="cart-count">0</span>
+                </a>
+                <a href="account.html" class="account-btn">
+                    <span class="icon">👤</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Account Section -->
+    <section class="account-section">
+        <div class="account-container">
+            <div class="account-sidebar">
+                <div class="user-profile">
+                    <div class="avatar">👤</div>
+                    <h2 id="user-name">Foydalanuvchi</h2>
+                </div>
+                <ul class="account-menu">
+                    <li><a href="#" onclick="showTab('profile')" class="active">Profil</a></li>
+                    <li><a href="#" onclick="showTab('orders')">Buyurtmalar</a></li>
+                    <li><a href="#" onclick="showTab('wishlist')">Sevimli Kitoblar</a></li>
+                    <li><a href="#" onclick="showTab('settings')">Sozlamalar</a></li>
+                    <li><a href="#" onclick="logout()">Chiqish</a></li>
+                </ul>
+            </div>
+
+            <div class="account-content">
+                <!-- Profile Tab -->
+                <div id="profile-tab" class="tab-content active">
+                    <h2>Profil Ma'lumotlari</h2>
+                    <form onsubmit="updateProfile(event)">
+                        <div class="form-group">
+                            <label>To'liq Ism</label>
+                            <input type="text" id="profile-name" placeholder="Masalan: Ali Karimov" value="">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="profile-email" placeholder="masalan@example.com" value="">
+                        </div>
+                        <div class="form-group">
+                            <label>Telefon</label>
+                            <input type="tel" id="profile-phone" placeholder="+998 90 123 45 67" value="">
+                        </div>
+                        <div class="form-group">
+                            <label>Manzil</label>
+                            <input type="text" id="profile-address" placeholder="Masalan: Tashkent, Mirzo Ulugbek ko'chasi" value="">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Saqlash</button>
+                    </form>
+                </div>
+
+                <!-- Orders Tab -->
+                <div id="orders-tab" class="tab-content">
+                    <h2>Buyurtmalar Tarixi</h2>
+                    <div id="orders-list">
+                        <!-- Orders will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Wishlist Tab -->
+                <div id="wishlist-tab" class="tab-content">
+                    <h2>Sevimli Kitoblar</h2>
+                    <div class="books-grid" id="wishlist-books">
+                        <!-- Wishlist books will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Settings Tab -->
+                <div id="settings-tab" class="tab-content">
+                    <h2>Sozlamalar</h2>
+                    <div class="settings-group">
+                        <label><input type="checkbox" checked> Email Bildirishnomalarini Qabul Qilish</label>
+                        <label><input type="checkbox" checked> SMS Bildirishnomalarini Qabul Qilish</label>
+                        <label><input type="checkbox"> Yangiliklar Haqida Bildirishnomalar</label>
+                    </div>
+                    <button class="btn btn-secondary">Parolni O'zgartirish</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Bayon Kitob Do'koni</h4>
+                <p>Eng yaxshi kitoblarni topish uchun sizning ishonchli hamkoringiz</p>
+            </div>
+            <div class="footer-section">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="catalog.html">Katalog</a></li>
+                    <li><a href="about.html">Biz Haqimizda</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Qonuniy</h4>
+                <ul>
+                    <li><a href="#">Shartlar</a></li>
+                    <li><a href="#">Maxfiylik Siyosati</a></li>
+                    <li><a href="#">Qaytarish Siyosati</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Ijtimoiy Tarmoqlar</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Bayon Kitob Do'koni. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
